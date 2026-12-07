@@ -1,0 +1,11 @@
+pycache/
+*.py[cod]
+.venv/
+venv/
+tmp/*
+!tmp/.gitkeep
+data/raw/*
+!data/raw/.gitkeep
+*.pkl
+*.h5
+*.keras

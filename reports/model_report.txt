@@ -1,0 +1,22 @@
+
+========================================
+             CardioAI Report
+========================================
+
+Project:
+CardioAI - ECG Analysis System
+
+Date:
+2026-12-08 01:22:27
+
+Model:
+Random Forest
+
+Accuracy:
+1.0000
+
+Important Note:
+This is an educational research result.
+It is not a medical diagnosis.
+
+========================================
